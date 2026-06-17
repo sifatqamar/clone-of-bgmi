@@ -1,0 +1,295 @@
+@font-face{
+    font-family: regular;
+    src: url(./Teko-Regular.ttf);
+}
+@font-face{
+    font-family: bold;
+    src: url(./Teko-SemiBold.ttf);
+}
+@font-face{
+    font-family: head;
+    src: url(./HeadlinerNo.45\ DEMO.ttf);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav{
+    width: 1351px;
+    height: 76px;
+   font-family:regular ;
+    background-color: #000000;
+    position: fixed;
+    z-index: 2;
+}
+.logo{
+    margin-left: 16px;
+}
+.logo >img{
+    height: 50px;
+    width: 122.2px;
+    margin-top: 5px;
+    margin-left: 5px;
+}
+.header{
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+.upp{
+    display: flex;
+    justify-content: space-between;
+    width: 75px;
+    
+    
+}
+.upp >img{
+    width: 15px;
+    height: 15px;
+    margin-top: 3px;
+    opacity: .7;
+}
+.text{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #FFFFFF80;
+    font-size: 20px;
+    font-weight: 400;
+   list-style: none;
+   width: 560px;
+   height: 76px;
+   margin-left: 35px;
+   text-align: center;
+}
+.home{
+    color: #F2A900;
+}
+.text2{
+    width: 580.81px;
+    height: 76px;
+    margin-left: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+   
+}
+.text22{
+   
+    width: 220px;
+    margin-top: 5px;
+    
+}
+.text3{
+    display: flex;
+    font-size: 20px;
+    font-family:bold; 
+}
+.shop{
+   margin-right: 10px;
+}
+.download{
+    width: 141.81px;
+    height: 76px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #333333;
+
+    
+}
+.ios{
+    background-color: #ECA800;
+    border-right: .2px solid #000000;
+}
+.aos{
+    background-color: #E2AD0D;
+}
+
+.bgimg{
+    background-image: url(./img_\(1\)1.png);
+  width: 1351px;
+  height:759.938px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+}
+.ind{
+    width: 755.5px;
+    height: 663.94px;
+    color: aliceblue;
+    margin-left: 77px;
+    position: absolute;
+    
+}
+.india{
+line-height: 65px;
+color: white;
+font-size: 72px;
+font-family: bold;
+margin-top: 250px;
+}
+.play{
+    margin-top: 20px;
+}
+.play > img{
+    padding-right: 6px;
+    padding-left: 0;
+}
+.mainbuy{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   width: 414px;
+    height: 58px;
+    margin-top: 7px;
+
+}
+.buy1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    font-family: regular;
+  color: #fff;
+     width: 202px;
+    height: 48px;
+    border-radius: 6px;
+    background-color: #BE4F0D;
+
+}
+.buy{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    font-family: regular;
+  color: #fff;
+     width: 202px;
+    height: 48px;
+     border-radius: 6px;
+    background-color: #BE4F0D;
+    
+}
+.apk{
+    margin-top: 7px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: regular;
+  color: #0c0b0b;
+    background-color: #ECA800;
+    width: 412px;
+    height: 48px;
+    border-radius: 6px;
+    font-size: 27px; 
+}
+.bgcontainer{
+    background: url(https://www.battlegroundsmobileindia.com/common/img/main/videot_bg.jpg);
+     width: 1351px;
+    height: 972px;
+   position: relative;  
+}
+.txt{
+   font-family: head;
+    color: #333;
+    font-size: 55px;
+    margin-top: 90px;
+    position: absolute;
+    margin-left: 540px;
+   
+}
+.yt > iframe{
+    margin-left: 70px;
+    position: absolute;
+    margin-top: 170px;
+}
+.bottom{
+    background: url(	https://www.battlegroundsmobileindia.com/common/img/main/app_bg.jpg);
+    background-size:cover;
+    background-repeat: no-repeat;
+    background-clip: border-box;
+    overflow-x: hidden;
+    width: 1351px;
+    height: 389.19px;
+}
+
+.bgmi{
+   
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    margin-top: 50px;
+    width: 1200px;
+    height: 122px;
+  
+}
+.tit{
+     display: flex;
+    justify-content: center;
+    margin: auto;
+   width: 1200px;
+   height:40px; 
+   margin-top: 5px;
+    color: #333;
+    font-weight: 700;
+    font-size: 28px;
+    font-family: bold; 
+}
+.tit2{
+     display: flex;
+    justify-content: center;
+    margin: auto;
+   width: 1200px;
+   height:40px; 
+    color: #333;
+    font-weight: 700;
+    font-size: 28px;
+    font-family: bold; 
+}
+
+
+.play1{
+     display: flex;
+    justify-content: center;
+    margin: auto;
+    width: 1200px;
+    height: 76px;
+    margin-top: 10px; 
+}
+footer{
+    width: 1351px;
+    height: 141px;
+    background-color: #000000;
+}
+.logo2{
+    width: 1200px;
+    height: 42px;
+    display: flex;
+    justify-content: center;
+    margin-left: 75px;
+}
+.logo2 > img{
+    margin-top: 25px;
+}
+.copyright{
+    color: rgba(153, 153, 153);
+    font-size: 14px;
+    font-family: regular;
+    margin-left: 590px;
+      margin-top: 25px;
+}
+.end{
+    color: rgba(153, 153, 153);
+    font-size: 13px;
+    font-family: bold;
+    display: flex;
+    justify-content: space-between;
+    width: 800px;
+    margin-left: 300px;
+    margin-top: 8px;
+
+}
